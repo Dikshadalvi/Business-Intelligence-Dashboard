@@ -1,0 +1,22 @@
+{
+  "raw_rows": 1171,
+  "cleaned_rows": 1153,
+  "missing_order_id_dropped": 1,
+  "duplicates_removed": 14,
+  "invalid_rows_removed": 3,
+  "missing_ship_dates_imputed": 10,
+  "missing_profits_recalculated": 12,
+  "missing_customer_names_imputed": 6,
+  "date_range": {
+    "min": "2024-01-01",
+    "max": "2025-12-28"
+  },
+  "summary_kpis": {
+    "total_sales": 1606107.5,
+    "total_profit": 284768.59,
+    "profit_margin_pct": 17.73,
+    "total_orders": 680,
+    "total_customers": 205,
+    "total_line_items": 1153
+  }
+}
